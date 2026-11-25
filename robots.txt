@@ -12,3 +12,5 @@ Disallow: /
 
 User-agent: *
 Allow: /
+
+Sitemap: https://washingtonprobates.com/sitemap.xml
