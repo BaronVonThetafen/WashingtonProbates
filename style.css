@@ -59,3 +59,12 @@
   .wp-footer .wp-links {grid-template-columns: 1fr}
 }
 @media print {.wp-footer {display: none}}
+
+.policy-page{width:min(730px,90%);margin:clamp(28px,5vw,65px) auto}
+.policy-page h1{font-size:clamp(2.1rem,5vw,3.1rem);margin:18px 0 20px;text-wrap:balance}
+.policy-page h2{font-size:clamp(1.65rem,4vw,2rem);margin:0 0 16px;scroll-margin-top:22px}
+.policy-page section{border-top:1px solid #ddd6ca;padding-top:28px;margin-top:28px}
+.policy-links{display:flex;gap:6px 22px;flex-wrap:wrap;font:600 .96rem/1.6 "Segoe UI",Arial,sans-serif}
+.policy-links a{display:inline-flex;align-items:center;min-height:40px}
+.policy-back{margin:2rem 0}
+@media print{.policy-page{margin:0;width:100%}.policy-back,.policy-links,.policy-page .crumb{display:none}.policy-page h2{break-after:avoid}}
